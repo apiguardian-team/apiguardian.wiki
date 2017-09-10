@@ -1,0 +1,10 @@
+- [ ] Change `version` in `gradle.properties` to the version about to be released
+- [ ] Change artifact versions in README.MD
+- [ ] Commit with message "Release ${VERSION}"
+- [ ] Execute `./gradlew clean uploadArchives`
+- [ ] Close staging repo on [Nexus](https://oss.sonatype.org/)
+- [ ] Release staging repo on [Nexus](https://oss.sonatype.org/)
+- [ ] Tag current commit
+- [ ] Execute `./gradlew -PreleaseBranch=r1.0.0 -PreplaceCurrentDocs clean publishGhPages`
+- [ ] Change version in `gradle.properties` to new development version
+- [ ] Push to GitHub
