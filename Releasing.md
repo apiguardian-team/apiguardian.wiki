@@ -1,10 +1,13 @@
 - [ ] Change `version` in `gradle.properties` to the version about to be released
 - [ ] Change artifact versions in README.MD
 - [ ] Commit with message "Release ${VERSION}"
-- [ ] Execute `./gradlew clean uploadArchives`
+- [ ] Execute `./gradlew clean publish`
 - [ ] Close staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Release staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Tag current commit
-- [ ] Execute `./gradlew -PreleaseBranch=r1.0.0 -PreplaceCurrentDocs clean publishGhPages`
+- [ ] Publish Javadoc and User Guide to GitHub pages
+  - [ ] Prepare Git: `git config --global commit.gpgsign false && git config --global user.email $YOUR_EMAIL`
+  - [ ] Generate and upload docs: `./gradlew --no-build-cache -PreplaceCurrentDocs clean gitPublishPush`
+  - [ ] Restore old Git settings: `git config --global commit.gpgsign true && git config --global --unset user.email`
 - [ ] Change version in `gradle.properties` to new development version
 - [ ] Push to GitHub
