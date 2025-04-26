@@ -1,7 +1,7 @@
 - [ ] Change `version` in `gradle.properties` to the version about to be released
 - [ ] Change artifact versions in README.MD
 - [ ] Commit with message "Release ${VERSION}"
-- [ ] Execute `./gradlew clean publishAllPublicationsToCentralPortal -PmavenCentralPublicationType=AUTOMATIC`
+- [ ] Execute `./gradlew clean publishAllPublicationsToCentralPortal -PmavenCentralPublishingType=AUTOMATIC`
 - [ ] Tag current commit
 - [ ] Publish Javadoc and User Guide to GitHub pages
   - [ ] Prepare Git: `git config --global commit.gpgsign false && git config --global user.email $YOUR_EMAIL`
